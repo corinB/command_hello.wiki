@@ -10,7 +10,7 @@ Welcome to the command_hello wiki!
 커밋을 언제하는지 적어본다
 
 ### 커밋 메세지 커멘션
-
+메세지 커멘션
 
 #위키
 
