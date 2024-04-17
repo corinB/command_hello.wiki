@@ -18,4 +18,4 @@ Welcome to the command_hello wiki!
 - 목록3
 
 # 문서링크
- [ test ] (https://github.com/corinB/command_hello/wiki/_new)
+ [ test ] (https://github.com/corinB/command_hello/wiki)
